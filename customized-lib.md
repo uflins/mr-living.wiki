@@ -21,8 +21,8 @@
 * Issue: The price format still has no perfect config for different currency. The hard code modified is necessary.
 * Solve: <br/>
    _lib/internal/Magento/Framework/Pricing/PriceCurrencyInterface.php_
-   `const DEFAULT_PRECISION = 2;` to `const DEFAULT_PRECISION = 0;` <br/>
+<pre>const DEFAULT_PRECISION = 2;</pre> to <pre>const DEFAULT_PRECISION = 0;</pre>
    _lib/internal/Magento/Framework/Locale/Format.php_
-   `'requiredPrecision' => $requiredPrecision,` to `$requiredPrecision, 'requiredPrecision' => 0,`
+<pre>'requiredPrecision' => $requiredPrecision,</pre> to <pre>'requiredPrecision' => 0,</pre>
 
 ##
