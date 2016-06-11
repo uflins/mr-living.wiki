@@ -1,4 +1,4 @@
-# Update Magento
+# Update Magento Version
 * update processing
 <pre>mkdir magento2-2.0.x && cd magento2-2.0.x && wget https://dl.dropboxusercontent.com/u/49719918/magento2-2.0.x.zip</pre>
 <pre>unzip magento2-2.0.x</pre>
