@@ -9,3 +9,4 @@ Welcome to the mr-living wiki!
 ### Useful cmd
 <pre>find . -name "xxx" -print</pre>
 <pre>grep -rnw "path" -e "pattern"</pre>
+<pre>find FileName | xargs -i sed -i 's/pattern_old/pattern_new/g' {}</pre>
