@@ -3,6 +3,26 @@
 # Configure
 * HTTPS (SSL) enable
 * CORS solve http://enable-cors.org/server_apache.html
+<pre>
+#啟動 apache2 header 模組
+$sudo a2enmod headers
+$sudo service apache2 restart
+</pre><pre>
+#修改 sites-available 的 .con
+#加入 Header set Access-Control-Allow-Origin "*.mrliving.com.tw"
+</pre><pre>
+#測試 -t
+$sudo apachectl -t
+</pre><pre>
+#重新讀入設定檔
+$sudo service apache2 reload
+</pre>
+
+啟動 apache2 header 模組
+a2enmod headers
+
+
+
 * CDN setting
 
 ## Ref:
