@@ -35,8 +35,7 @@ $ curl -I -s -X GET -H \
 https://static.mrliving.com.tw/_cache/merged/af4abeaf6268f3270bb58b95743785ef.min.js
 </pre>
 確認回應內容有以下字串
-`Access-Control-Allow-Origin: *.mrliving.com.tw`
-
+`Access-Control-Allow-Origin: https://www.mrliving.com.tw`
 ## Ref:
 * https://buzzorange.com/techorange/2016/07/20/http2/
 * http://www.developers-paradise.com/wp-content/uploads/2016/05/20-Branko-Toic-Http2-in-Magento-2.pdf
