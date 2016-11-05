@@ -2,7 +2,7 @@
 
 # Configure
 * HTTPS (SSL) enable
-* CORS solve
+* CORS solve http://enable-cors.org/server_apache.html
 * CDN setting
 
 ## Ref:
