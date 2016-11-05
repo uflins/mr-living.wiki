@@ -9,7 +9,10 @@ $sudo a2enmod headers
 $sudo service apache2 restart
 </pre><pre>
 #修改 sites-available 的 .con
-#加入 Header set Access-Control-Allow-Origin "*.mrliving.com.tw"
+#加入...於 **VirtualHost** Block
+Header set Access-Control-Allow-Origin "https://www.mrliving.com.tw"
+Header set Access-Control-Allow-Methods "POST, GET, OPTIONS"
+Header set Access-Control-Max-Age "2592000"
 </pre><pre>
 #測試 -t
 $sudo apachectl -t
