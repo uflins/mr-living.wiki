@@ -1,9 +1,9 @@
 # Architecture
 
 # Configure
-HTTPS (SSL) enable
-CORS solve
-CDN setting
+* HTTPS (SSL) enable
+* CORS solve
+* CDN setting
 
 ## Ref:
 * https://buzzorange.com/techorange/2016/07/20/http2/
