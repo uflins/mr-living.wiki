@@ -8,8 +8,9 @@
 $sudo a2enmod headers
 $sudo service apache2 restart
 </pre><pre>
-#修改 sites-available 的 .con
-#加入...於 **VirtualHost** Block
+#修改 static folder 的 .htaccess
+mgtmrl@.../pub/static$ vim .htaccess
+#加入以下於 **VirtualHost** Block
 Header set Access-Control-Allow-Origin "https://www.mrliving.com.tw"
 Header set Access-Control-Allow-Methods "POST, GET, OPTIONS"
 Header set Access-Control-Max-Age "2592000"
