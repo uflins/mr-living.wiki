@@ -9,11 +9,19 @@ $sudo a2enmod headers
 $sudo service apache2 restart
 </pre><pre>
 #修改 static folder 的 .htaccess
-mgtmrl@.../pub/static$ vim .htaccess
-#加入以下於 **VirtualHost** Block
-Header set Access-Control-Allow-Origin "https://www.mrliving.com.tw"
-Header set Access-Control-Allow-Methods "POST, GET, OPTIONS"
-Header set Access-Control-Max-Age "2592000"
+$ vim .htaccess
+#加入以下Block
+`<IfModule mod_headers.c>
+    <FilesMatch .*\.(eot|ttf|otf|woff|woff2)$>
+        Header set Access-Control-Allow-Origin "*"
+        Header set Age "484068"
+    </FilesMatch>
+    <FilesMatch .*\.(html|json)$>
+        SetEnvIf Origin "http(s)?://(www\.)?(mrliving.com.tw|mrliving.co|mrliving.tw)$" AccessControlAllowOrigin=$0
+        Header add Access-Control-Allow-Origin %{AccessControlAllowOrigin}e env=AccessControlAllowOrigin
+        Header set Age "600"
+    </FilesMatch>
+</IfModule>`
 </pre><pre>
 #測試 -t
 $sudo apachectl -t
