@@ -2,7 +2,7 @@
 * pub/errors/default/503.phtml
 * pub/errors/default/nocache.phtml
 
-## Add 
+## Add Content
 ```
 <p><strong><span style="font-size: medium;">很抱歉，伺服器正在維護中，請您稍後。 </span></strong></p>
 <br>
