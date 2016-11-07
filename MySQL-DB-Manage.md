@@ -32,3 +32,8 @@ UPDATE core_config_data
 	WHERE 'web/secure/base_static_url' = path
 ;
 </pre>
+
+### Developer Config
+<pre>
+SELECT * FROM core_config_data WHERE path LIKE 'dev%';
+</pre>
