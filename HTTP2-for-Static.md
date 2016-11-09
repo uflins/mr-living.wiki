@@ -34,7 +34,10 @@ $ vim .htaccess
 </IfModule>`
 </pre><pre>
 #測試 -t
+#Apache
 $sudo apachectl -t
+#Nginx
+$sudo nginx -c /etc/nginx/nginx.conf -t
 </pre><pre>
 #重新讀入設定檔
 $sudo service apache2 reload
