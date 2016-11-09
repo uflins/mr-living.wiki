@@ -6,6 +6,12 @@
 #檢查 openssl 版本
 $apt-cache policy openssl
 </pre>
+<pre>
+# 檢查apache2版本 /usr/lib/apache2/modules 中是否有 mod_http2.so
+# 與 /etc/apache2/mods-available/http2.load
+# 啟動 http2 模組
+$ a2enmod http2
+</pre>
 * CORS solve http://enable-cors.org/server_apache.html
 <pre>
 #啟動 apache2 header 模組
