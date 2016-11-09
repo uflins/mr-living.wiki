@@ -2,6 +2,10 @@
 
 # Configure
 * HTTPS (SSL) enable
+<pre>
+#檢查 openssl 版本
+$apt-cache policy openssl
+</pre>
 * CORS solve http://enable-cors.org/server_apache.html
 <pre>
 #啟動 apache2 header 模組
