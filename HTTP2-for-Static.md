@@ -6,6 +6,14 @@
 #檢查 openssl 版本
 $apt-cache policy openssl
 </pre>
+#檢查php built on openssl version
+<pre>
+php -i | grep "SSL Version"
+</pre>
+#檢查Nginx built on openssl version
+<pre>
+nginx -V
+</pre>
 <pre>
 # 檢查apache2版本 /usr/lib/apache2/modules 中是否有 mod_http2.so
 # 與 /etc/apache2/mods-available/http2.load
