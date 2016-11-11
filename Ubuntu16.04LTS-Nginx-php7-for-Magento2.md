@@ -22,6 +22,7 @@ openssl s_client -connect myexample.org:443 -tls1 -tlsextdebug -status
 * [TLS 握手优化详解](https://imququ.com/post/optimize-tls-handshake.html#toc-4)
 * [Let' encrypt - nginx - OCSP stapling](http://unix.stackexchange.com/questions/259430/let-encrypt-nginx-ocsp-stapling)
 * [設定-gmail-smtp-寄送-email](http://www.iknorns.com/%e8%a8%ad%e5%ae%9a-gmail-smtp-%e5%af%84%e9%80%81-email-magento2/)
+* [Nginx：使用 HttpGzipModule](http://nginx.org/en/docs/http/ngx_http_gzip_module.html)
 
 ## Testing Performance Site
 * https://tools.keycdn.com/http2-test
