@@ -1,4 +1,23 @@
 ## List
+* Ubuntu 16.04 lTS
+* openssl 1.0.2g
+```
+apt-cache policy openssl
+```
+* nginx 1.10.0 確定built on openssl 1.0.2g
+```
+nginx -V
+```
+* php 7.0.8 確定built on openssl 1.0.2g
+```
+php -i | grep "SSL Version"
+```
+* Redis 3.2
+* smtp Mail server
+* Magento2.0.9
+* LetsEncrypts
+* MySQL Client 5.7
+* Composer 1.2.2
 
 ## Checking
 ### Nginx check
