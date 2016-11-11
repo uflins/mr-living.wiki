@@ -1,0 +1,30 @@
+## List
+
+## Checking
+### Nginx check
+* 檢查設定
+```
+sudo nginx -t
+```
+* 重新啟動
+```
+sudo systemctl restart nginx
+```
+* 檢查支持 OCSP Stapling 
+```
+openssl s_client -connect myexample.org:443 -tls1 -tlsextdebug -status
+```
+正確回應 OCSP Response Data:OCSP Response Status: successful (0x0)
+
+## Reference 
+* [安裝php7](http://blog.analoglifestyle.com/magento-2-using-php7-nginx-and-ubuntu-14-04/)
+* [Let's Encrypt on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
+* [TLS 握手优化详解](https://imququ.com/post/optimize-tls-handshake.html#toc-4)
+* [Let' encrypt - nginx - OCSP stapling](http://unix.stackexchange.com/questions/259430/let-encrypt-nginx-ocsp-stapling)
+* [設定-gmail-smtp-寄送-email](http://www.iknorns.com/%e8%a8%ad%e5%ae%9a-gmail-smtp-%e5%af%84%e9%80%81-email-magento2/)
+
+## Testing Performance Site
+* https://tools.keycdn.com/http2-test
+* https://www.webpagetest.org/
+* https://developers.google.com/speed/pagespeed/insights/
+* https://www.ssllabs.com/ssltest/index.html
