@@ -14,10 +14,10 @@ php -i | grep "SSL Version"
 <pre>
 nginx -V
 </pre>
+#啟動 http2 模組
+<pre>
 # 檢查apache2版本 /usr/lib/apache2/modules 中是否有 mod_http2.so
 # 與 /etc/apache2/mods-available/http2.load
-# 啟動 http2 模組
-<pre>
 $ a2enmod http2
 </pre>
 * CORS solve http://enable-cors.org/server_apache.html
