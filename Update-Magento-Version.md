@@ -7,12 +7,12 @@
 <pre>mkdir magento2-2.0.x && cd magento2-2.0.x && wget https://dl.dropboxusercontent.com/u/49719918/magento2-2.0.x.zip</pre>
 <pre>unzip magento2-2.0.x</pre>
 <pre>cd magento2-2.0.x</pre>
-`magento maintenance:enable`
+<pre>magento maintenance:enable</pre>
 <pre>cp -R * /var/www/html/magento2ce/</pre>
-`cd /var/www/html/magento2ce/`
+<pre>cd /var/www/html/magento2ce/</pre>
 <pre>composer update</pre>
 <pre>magento setup:upgrade</pre>
-`rm -rf var/di`
-`magento setup:di:compile`
-`magento maintenance:disable`
+<pre>rm -rf var/di</pre>
+<pre>magento setup:di:compile</pre>
+<pre>magento maintenance:disable</pre>
 * check and renew customization files.
