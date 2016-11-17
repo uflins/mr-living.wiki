@@ -1,5 +1,5 @@
 #Backup env files & DBs
-app/etc/...
+先把整份 html\magento2ce\ 備份以及DB備份
 
 
 # Update Magento Version
@@ -7,8 +7,12 @@ app/etc/...
 <pre>mkdir magento2-2.0.x && cd magento2-2.0.x && wget https://dl.dropboxusercontent.com/u/49719918/magento2-2.0.x.zip</pre>
 <pre>unzip magento2-2.0.x</pre>
 <pre>cd magento2-2.0.x</pre>
+`magento maintenance:enable`
 <pre>cp -R * /var/www/html/magento2ce/</pre>
+`cd /var/www/html/magento2ce/`
 <pre>composer update</pre>
-<pre>rm -rf var/rcache/* var/di/* var/generation/* var/view_preprocessed/*</pre>
 <pre>magento setup:upgrade</pre>
+`rm -rf var/di`
+`magento setup:di:compile`
+
 * check and renew customization files.
