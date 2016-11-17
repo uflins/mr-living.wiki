@@ -14,5 +14,5 @@
 <pre>magento setup:upgrade</pre>
 `rm -rf var/di`
 `magento setup:di:compile`
-
+`magento maintenance:disable`
 * check and renew customization files.
