@@ -36,7 +36,7 @@ openssl s_client -connect myexample.org:443 -tls1 -tlsextdebug -status
 正確回應 OCSP Response Data:OCSP Response Status: successful (0x0)
 
 ## Reference 
-* [安裝php7](http://blog.analoglifestyle.com/magento-2-using-php7-nginx-and-ubuntu-14-04/)
+* [安裝php7](https://www.howtoforge.com/tutorial/installing-nginx-with-php7-fpm-and-mysql-on-ubuntu-16.04-lts-lemp/)
 * [Let's Encrypt on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-16-04)
 * [TLS 握手优化详解](https://imququ.com/post/optimize-tls-handshake.html#toc-4)
 * [Let' encrypt - nginx - OCSP stapling](http://unix.stackexchange.com/questions/259430/let-encrypt-nginx-ocsp-stapling)
