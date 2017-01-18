@@ -3,6 +3,28 @@
 # app/design/fronted/Mrl/mrlporto/Magento_Checkout
 ## templates/success.phtml 
 
+### retrieving the information of order
+
+```
+<?php /** Retrieving the order information to generate the payment link */ ?>
+            <?php if ($block->getOrderId()):?>
+            <?php $objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+                  $order_id   = $block->getOrderId();
+                  ......
+```
+
+### click function for directing to payment servers
+```
+<script>
+function gotopay() {
+    var dv = "mobile";
+    var go2pay_uri = "https://<<your payment host name>>/payment/go2pay.php?";
+    if( !( /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) ) {
+        dv="pc";
+    }
+    ...
+```
+
 # app/etc/i18n/
 
 `Your order number is: %1.`
