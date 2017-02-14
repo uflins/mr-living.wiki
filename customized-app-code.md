@@ -13,3 +13,19 @@ to
 <pre>...$block->formatCurrency($block->getDisplayValue(), (bool)$block->getIncludeContainer()) ?>... </pre>
 to 
 <pre>...$block->formatCurrency($block->getDisplayValue(), (bool)$block->getIncludeContainer()).'<span> 起</span>' ?>... </pre>
+
+
+## Magento 2.0.x Bug Fixed for Country dropdown List filtering in Cart Summary
+* Detail: The drop down List shows all countries in Cart Summary. 
+* Issue: General country selection in Config doesn't work.
+* Solve: <br />  app/code/Magento/Checkout/Block/Cart/LayoutProcessor.php
+<br /> Line 88 
+<pre>'options' => $this->countryCollection->load()->toOptionArray(),
+</pre>
+to
+<br /> Line 88 
+<pre>'options' => $this->countryCollection->loadByStore()->toOptionArray(),
+</pre>
+Ref. https://github.com/magento/magento2/commit/7b1ac83b92228803884f04cb74505b776bef59cd
+  
+  
