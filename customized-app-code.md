@@ -28,4 +28,13 @@ to
 </pre>
 Ref. https://github.com/magento/magento2/commit/7b1ac83b92228803884f04cb74505b776bef59cd
   
-  
+## Magento 2.0.x Hidden PostCode Field in Cart Summary Block
+* Detail: Hidden PostCode Field in Cart Summary Block
+* Solve: <br /> app/code/Magento/Checkout/Block/Cart/LayoutProcessor.php
+<br /> Line 99 
+<pre>'visible' => true,
+</pre>
+to
+<br /> Line 99 
+<pre>'visible' => false,
+</pre>
