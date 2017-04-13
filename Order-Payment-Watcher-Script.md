@@ -1,7 +1,7 @@
 ```
 #! /bin/bash -l
 
-mrl_fn_read=/${YourVar}/$(date +'%Y%m')_auth_check.log
+mrl_fn_read=/ttt/yyy/xxxx/xxxx/$(date +'%Y%m')_auth_check.log
 # find the max line
 mrl_order_mLine=$(cat $mrl_fn_read | wc -l)
 
@@ -20,12 +20,12 @@ echo $mrl_y
 if [ $mrl_x -gt $mrl_y ]; then
  echo "${mrl_z},${mrl_x}p"
  name=/tmp/$(date '+%s')_ssmtp_mail.txt
- recad="${YourVar}"
+ recad="ik.nornir@gmail.com"
  echo $name
  # create payload for ssmtp mail
  echo "To: $recad" > $name
- echo "From: ${YourVar}" >> $name
- echo "Subject: ${YourVar} $(date '+%s')" >> $name
+ echo "From: mrl-ad@mrliving.com.tw" >> $name
+ echo "Subject: MR.LIVING Customer Payment Notified $(date '+%s')" >> $name
  echo "" >> $name
 
 
@@ -40,6 +40,8 @@ if [ $mrl_x -gt $mrl_y ]; then
  # set the max line now
  /usr/local/bin/redis-cli set orderlogindex $mrl_x
 
+elif [ $mrl_y -gt $mrl_x ]; then
+ /usr/local/bin/redis-cli set orderlogindex 0
 else
   echo "Nothing change!"
 fi
