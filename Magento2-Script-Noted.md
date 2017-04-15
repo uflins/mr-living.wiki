@@ -16,3 +16,7 @@ require([
 );
 // ]]></script>
 --->
+```
+magento setup:static-content:deploy zh_Hant_TW
+magento setup:static-content:deploy en_US
+```
