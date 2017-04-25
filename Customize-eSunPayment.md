@@ -41,3 +41,10 @@ function gotopay() {
 
 `If you have came from any probelm. Welcome to contact <a href="mailto:service@mrliving.com.tw">service@mrliving.com.tw</a>, we will response to you ASAP.`
 
+### click payment for email
+
+Payment Link Block:
+`magento2ce/app/design/frontend/Mrl/mrlporto/Magento_Sales/templates/order_esun_payment_btn.phtml `
+
+EMAIL Template:
+`{{block class="Magento\Framework\View\Element\Template" name="order_esun_payment_btn" template="Magento_Sales::order_esun_payment_btn.phtml" increment_id=$order.increment_id area="frontend"}}`
