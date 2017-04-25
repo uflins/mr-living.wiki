@@ -41,6 +41,8 @@ function gotopay() {
 
 `If you have came from any probelm. Welcome to contact <a href="mailto:service@mrliving.com.tw">service@mrliving.com.tw</a>, we will response to you ASAP.`
 
+# app/design/frontend/Mrl/mrlporto/Magento_Sales/
+
 ### click payment for email
 
 Payment Link Block:
