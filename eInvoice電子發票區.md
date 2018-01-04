@@ -24,9 +24,11 @@
 
 ### 加入從 jsLayout 的component checkout-custom-field-validator 加入template
 /var/www/html/magento2ce/app/code/Bss/CheckoutCustomField/view/frontend/web/js/view/checkout-custom-field-validator.js
-`return Component.extend({
+```
+return Component.extend({
                 defaults: {
                     template: 'Bss_CheckoutCustomField/eInvoice-field'
                 }
-            });`
+            });
+```
 
