@@ -10,7 +10,7 @@
 <pre>magento maintenance:enable</pre>
 <pre>cp -R * /var/www/html/magento2ce/</pre>
 <pre>cd /var/www/html/magento2ce/</pre>
-<pre>composer update</pre>
+
 <pre>magento setup:upgrade</pre>
 <pre>rm -rf var/di</pre>
 <pre>magento setup:di:compile</pre>
