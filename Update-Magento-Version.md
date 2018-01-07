@@ -14,10 +14,10 @@
 <pre>magento setup:upgrade</pre>
 <pre>rm -rf var/di</pre>
 <pre>magento setup:di:compile</pre>
-<pre>magento maintenance:disable</pre>
 * check and renew customization files.
 
 ```
 magento setup:static-content:deploy zh_Hant_TW
 magento setup:static-content:deploy en_US
 ```
+<pre>magento maintenance:disable</pre>
